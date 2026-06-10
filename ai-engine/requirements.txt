@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+numpy
+opencv-python
+Pillow
+torch
+torchvision
+facenet-pytorch
+librosa
+soundfile
+matplotlib
+scipy
+python-multipart
